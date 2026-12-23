@@ -1,0 +1,8 @@
+Jarvis text mode. Type help or exit.
+> Remembered name.
+> name: Alex
+> Note saved.
+> Review the deployment
+> Reminder saved to your list.
+> Call client at 5
+> Goodbye.

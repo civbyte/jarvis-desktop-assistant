@@ -2,6 +2,20 @@
 
 A Python desktop automation project from CivByte. JARVIS turns explicit voice or keyboard commands into desktop actions and keeps a simple local memory.
 
+## Project overview
+
+**Challenge:** Routine desktop tasks often require switching between apps, remembering notes, and looking up system information.
+
+**Solution:** Jarvis provides a small command vocabulary for day-to-day desktop actions. The voice interface uses speech recognition; the text mode lets users run many of the same commands without a microphone.
+
+**Engineering decisions:** The command router is separated from system actions and storage. Application launches use a fixed allowlist rather than arbitrary shell commands. Local memory writes are protected from partial updates.
+
+**Demonstrated result:** The recorded text-mode run below saves and retrieves a name, note, and reminder using sample data. No customer data or private files are included.
+
+![Recorded text-mode demonstration of Jarvis](demo-terminal.png)
+
+[Raw recorded output](demo-output.txt)
+
 ## Features
 
 - Voice recognition and spoken responses, with a keyboard-only alternative.
