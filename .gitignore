@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+memory.json
+memory.txt
+notes.txt
+reminders.txt
+screenshot*.png
+*.lnk
+data/
